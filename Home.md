@@ -1,4 +1,4 @@
 # Welcome 
 ## to the hello-world wiki!
 
-[Segunda pagina](www.google.com.ar)
+[Segunda pagina](https://github.com/cmarri/hello-world.wiki.git)
